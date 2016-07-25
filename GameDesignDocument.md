@@ -72,12 +72,4 @@ _finishing a playable build_
 #### Week 4
 * If not released yet then release and try to get as many people as i can to download the game.
 
-#### Week 5
-_starting the polish_
-* [goals for the week]
-
-#### Week 6
-_submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
-
 [Back to top ^](#)
