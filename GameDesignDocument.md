@@ -12,9 +12,6 @@
     * [Week 2](#week-2)
     * [Week 3](#week-3)
     * [Week 4](#week-4)
-    * [Week 5](#week-5)
-    * [Week 6](#week-6)
-
 ---
 
 ### Game Design
@@ -59,17 +56,21 @@ Right side is for tapping and the character jumps.
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+* Have a playable build for my game with atleast:
+   - 1 monster
+   - 1 target obstacle
+   - coins
+   - 1 regular obstacle
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Add a challenge system, at least 1 long distance monster, Game Center integration, basic shop.
 
 #### Week 3
-* [goals for the week]
+* Finish shop, play test, polish and hopefully release
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* If not released yet then release and try to get as many people as i can to download the game.
 
 #### Week 5
 _starting the polish_
